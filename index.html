@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Fetno Derash Security and Cleaning Service PLC provides skilled security guards, cleaners and security products to government, embassies, banks, businesses and homes in Addis Ababa, Ethiopia.">
+<meta name="theme-color" content="#0D3A50">
+<meta property="og:title" content="Fetno Derash Security and Cleaning Service PLC">
+<meta property="og:description" content="Fetno Derash Security and Cleaning Service PLC provides skilled security guards, cleaners and security products to government, embassies, banks, businesses and homes in Addis Ababa, Ethiopia.">
+<meta property="og:image" content="images/logo.png">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<title>Fetno Derash Security and Cleaning Service PLC | Addis Ababa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&family=Noto+Sans+Ethiopic:wght@400;600;700&display=swap">
+<style>
+/* Layout: sticky header, deep-blue hero with the logo and key facts, a zigzag band taken from the logo's pattern, then ruled sections for profile, story, services, clients, credentials and contact. */
+:root{
+  --bg:#F3F7F8; --surface:#FFFFFF; --fg:#13222A; --muted:#4D606A; --line:#D3DEE3;
+  --primary:#145A78; --on-primary:#FFFFFF; --eyebrow:#145A78;
+  --hero-bg:#0D3A50; --hero-fg:#F2F7F9; --hero-muted:#B4CAD5; --hero-line:#2D5C72; --hero-gold:#F0BE3C;
+  --overlay:rgba(8,18,24,.88);
+  --font-display:"Barlow Condensed","Noto Sans Ethiopic","Arial Narrow",Arial,sans-serif;
+  --font-body:"Source Sans 3","Noto Sans Ethiopic",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0B1317; --surface:#121D23; --fg:#E5EEF1; --muted:#93A7B1; --line:#22333C;
+    --primary:#F0BE3C; --on-primary:#0B1317; --eyebrow:#F0BE3C;
+    --hero-bg:#0A2A3A; --hero-line:#24506A;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0B1317; --surface:#121D23; --fg:#E5EEF1; --muted:#93A7B1; --line:#22333C;
+  --primary:#F0BE3C; --on-primary:#0B1317; --eyebrow:#F0BE3C;
+  --hero-bg:#0A2A3A; --hero-line:#24506A;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:17px;line-height:1.6;margin:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+h1,h2,h3{font-family:var(--font-display);font-weight:700;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:.01em}
+h2{font-size:clamp(2rem,4.5vw,2.9rem);text-transform:uppercase}
+h3{font-size:1.3rem;text-transform:uppercase;letter-spacing:.04em}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--eyebrow);outline-offset:3px}
+.wrap{width:100%;max-width:1120px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font-family:var(--font-display);font-weight:600;text-transform:uppercase;letter-spacing:.16em;font-size:.95rem;color:var(--eyebrow)}
+.am{font-family:"Noto Sans Ethiopic",var(--font-body)}
+
+/* Header */
+header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:var(--bg);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:10px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.brand img{width:46px;height:46px;flex:none;object-fit:contain}
+.brand b{display:block;font-family:var(--font-display);font-weight:700;font-size:1.45rem;text-transform:uppercase;letter-spacing:.06em;line-height:1}
+.brand small{display:block;font-size:.8rem;color:var(--muted);letter-spacing:.02em;line-height:1.25}
+nav.main{display:flex;align-items:center;gap:22px}
+nav.main a{text-decoration:none;font-weight:500;font-size:.98rem}
+nav.main a:hover{color:var(--eyebrow)}
+.btn{display:inline-block;text-decoration:none;font-family:var(--font-display);font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:1.05rem;padding:11px 22px;border-radius:4px;border:2px solid var(--primary);background:var(--primary);color:var(--on-primary);cursor:pointer}
+.btn:hover{filter:brightness(1.1)}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+nav.main .btn{padding:7px 16px;font-size:.95rem}
+nav.main .btn:hover{color:var(--on-primary)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--fg);border-radius:4px;font:inherit;font-weight:600;padding:6px 12px;cursor:pointer}
+@media (max-width:860px){
+  .menu-btn{display:block}
+  nav.main{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;padding:8px max(16px,env(safe-area-inset-right,0px)) 16px max(16px,env(safe-area-inset-left,0px))}
+  nav.main.open{display:flex}
+  nav.main a{padding:12px 0;border-bottom:1px solid var(--line)}
+  nav.main .btn{margin-top:12px;text-align:center;border-bottom:2px solid var(--primary)}
+}
+@media (max-width:380px){.brand small{display:none}}
+
+/* Hero */
+.hero{background:var(--hero-bg);color:var(--hero-fg)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center;padding-block:68px 76px}
+.hero .eyebrow{color:var(--hero-gold)}
+.hero h1{font-size:clamp(3rem,8vw,5.4rem);text-transform:uppercase;margin:14px 0 20px}
+.hero h1 em{font-style:normal;color:var(--hero-gold)}
+.hero p.lead{font-size:1.18rem;color:var(--hero-muted);max-width:34em}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.hero .btn{background:var(--hero-gold);border-color:var(--hero-gold);color:#10202A}
+.hero .btn.ghost{background:transparent;color:var(--hero-fg);border-color:var(--hero-muted)}
+.glance{border:1px solid var(--hero-line);border-radius:6px;background:rgba(0,0,0,.16);padding:26px 24px 8px}
+.glance img{width:min(220px,60%);margin:0 auto 12px}
+.glance .name{text-align:center;font-size:1.05rem;color:var(--hero-muted);margin-bottom:14px}
+.glance dl{margin:0}
+.glance dl div{display:grid;grid-template-columns:minmax(0,7.5em) minmax(0,1fr);gap:12px;padding:11px 0;border-top:1px solid var(--hero-line)}
+.glance dt{color:var(--hero-muted);font-size:.93rem}
+.glance dd{margin:0;font-weight:500}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:36px;padding-block:44px 52px}}
+
+.zig{height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14'%3E%3Crect width='28' height='14' fill='%23E0A91E'/%3E%3Cpolygon points='0,14 7,2 14,14' fill='%23C8382B'/%3E%3Cpolygon points='14,14 21,2 28,14' fill='%232E8B45'/%3E%3C/svg%3E") repeat-x;background-size:28px 14px}
+
+/* Sections */
+section.block{padding-block:80px;border-bottom:1px solid var(--line);scroll-margin-top:72px}
+section.alt{background:var(--surface)}
+section.block .head{display:grid;gap:10px;margin-bottom:38px;max-width:38em}
+section.block .head p{color:var(--muted);font-size:1.1rem}
+@media (max-width:640px){section.block{padding-block:54px}}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:56px;align-items:start}
+@media (max-width:860px){.two{grid-template-columns:1fr;gap:34px}}
+.prose{display:grid;gap:18px;max-width:38em}
+dl.facts{margin:0;border-top:2px solid var(--fg)}
+dl.facts div{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+dl.facts dt{color:var(--muted);font-size:.95rem}
+dl.facts dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+.vm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:64px}
+.vm div{border-top:2px solid var(--fg);padding-top:16px}
+.vm p{margin-top:10px;font-size:1.12rem;max-width:30em}
+@media (max-width:760px){.vm{grid-template-columns:1fr;gap:28px;margin-top:44px}}
+.sub{margin:56px 0 18px}
+.values{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 28px;border-top:2px solid var(--fg)}
+.values li{padding:14px 0;border-bottom:1px solid var(--line);font-weight:500}
+@media (max-width:980px){.values{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.values{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.goals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.goals div{border-top:2px solid var(--fg);padding-top:14px;color:var(--muted)}
+@media (max-width:760px){.goals{grid-template-columns:1fr;gap:20px}}
+
+/* Story log */
+.log{list-style:none;margin:0;padding:0;border-top:2px solid var(--fg)}
+.log li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:8px 28px;padding:22px 0;border-bottom:1px solid var(--line)}
+.log .when{font-family:var(--font-display);font-weight:700;font-size:1.5rem;color:var(--eyebrow);line-height:1.2}
+.log h3{margin-bottom:6px}
+.log p{color:var(--muted);max-width:42em}
+@media (max-width:640px){.log li{grid-template-columns:1fr}}
+
+/* Services */
+.services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;border-top:2px solid var(--fg)}
+.services div{padding:22px 0;border-bottom:1px solid var(--line)}
+.services p{color:var(--muted);margin-top:6px}
+@media (max-width:760px){.services{grid-template-columns:1fr}}
+
+/* Clients */
+.serve{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.serve div{border-top:2px solid var(--fg);padding-top:14px}
+.serve ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px;color:var(--muted)}
+@media (max-width:980px){.serve{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.serve{grid-template-columns:1fr}}
+
+/* Document gallery */
+.docs{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px}
+.doc{display:flex;flex-direction:column;gap:10px;background:none;border:0;padding:0;color:inherit;font:inherit;text-align:left;cursor:zoom-in}
+.doc .thumb{background:var(--bg);border:1px solid var(--line);border-radius:4px;aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.doc img{width:100%;height:100%;object-fit:contain}
+.doc b{display:block;font-weight:600;line-height:1.3}
+.doc span{display:block;color:var(--muted);font-size:.93rem;line-height:1.35}
+.doc:hover .thumb{border-color:var(--eyebrow)}
+@media (max-width:560px){.docs{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.doc span{font-size:.88rem}}
+.hint{color:var(--muted);font-size:.95rem;margin-top:18px}
+#lb{position:fixed;inset:0;z-index:100;background:var(--overlay);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px max(16px,env(safe-area-inset-right,0px)) 20px max(16px,env(safe-area-inset-left,0px))}
+#lb[hidden]{display:none}
+#lb img{max-height:82vh;max-width:min(100%,1000px);width:auto;height:auto;object-fit:contain;background:#fff;border-radius:3px}
+#lb p{color:#EAF2F5;text-align:center}
+#lb button{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:max(16px,env(safe-area-inset-right,0px));background:#fff;color:#111;border:0;border-radius:4px;font:inherit;font-weight:600;padding:8px 16px;cursor:pointer}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px}
+@media (max-width:820px){.contact-grid{grid-template-columns:1fr;gap:30px}}
+.phones{display:grid;gap:4px}
+.phones a,.mail a{text-decoration:none;font-variant-numeric:tabular-nums}
+.phones a:hover,.mail a:hover{text-decoration:underline}
+footer.site{padding-block:30px calc(30px + env(safe-area-inset-bottom,0px));color:var(--muted);font-size:.93rem}
+footer.site .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+footer.site .fb{display:flex;align-items:center;gap:12px}
+footer.site img{width:36px;height:36px;object-fit:contain}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Fetno Derash Security and Cleaning Service, home">
+      <img src="images/logo.png" alt="" width="46" height="46">
+      <span><b>Fetno Derash</b><small>Security &amp; Cleaning Service PLC</small></span>
+    </a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="main" id="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#clients">Clients</a>
+      <a href="#credentials">Credentials</a>
+      <a class="btn" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Security and cleaning services, Addis Ababa</p>
+        <h1>Safe places. <em>Clean places.</em></h1>
+        <p class="lead">Fetno Derash serves government offices, embassies, banks, businesses and homes with skilled guards and dependable cleaners, backed by more than two decades of experience in the Ethiopian national defence force.</p>
+        <div class="actions">
+          <a class="btn" href="#services">Our services</a>
+          <a class="btn ghost" href="#contact">Contact us</a>
+        </div>
+      </div>
+      <div class="glance">
+        <img src="images/logo.png" alt="Fetno Derash logo" width="220" height="220">
+        <p class="name am">ፈጥኖ ደራሽ የጥበቃና የፅዳት አገልግሎት</p>
+        <dl>
+          <div><dt>Established</dt><dd>2013 E.C.</dd></div>
+          <div><dt>Based in</dt><dd>Addis Ababa, Ethiopia</dd></div>
+          <div><dt>Experience</dt><dd>20+ years in the national defence force</dd></div>
+          <div><dt>Trusted by</dt><dd>15+ industrial and commercial firms</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+  <div class="zig" aria-hidden="true"></div>
+
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Company profile</p>
+        <h2>Who we are</h2>
+      </div>
+      <div class="two">
+        <div class="prose">
+          <p>Fetno Derash Security and Cleaning Service PLC provides security and cleaning to government offices, non-governmental organizations, embassies, banks, and commercial and residential buildings. We offer daily, weekly and monthly service on short-term and long-term contracts.</p>
+          <p>We were founded on the principle of warm, friendly and efficient service. Our staff know how to get the job done, and we often exceed our clients' expectations. No office is too big or too small for our skilled and experienced team.</p>
+          <p>Fetno Derash is a privately owned Ethiopian company. It was started by the National Ethiopian Army Association and is owned by shareholders who are association members and senior military leaders.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Registered name</dt><dd><span class="am">ፈጥኖ ደራሽ የጥበቃና የፅዳት አገልግሎት ኃ/የተ/የግ/ማህበር</span><br>Fetno Derash Security and Cleaning Service PLC</dd></div>
+          <div><dt>Legal form</dt><dd>Private limited company</dd></div>
+          <div><dt>Founded</dt><dd>2013 E.C.</dd></div>
+          <div><dt>Head office</dt><dd>Arada Sub-city, Woreda 09, Addis Ababa</dd></div>
+          <div><dt>General Manager</dt><dd>Tariku Bekle Westifnose</dd></div>
+          <div><dt>Field</dt><dd>Security and cleaning services</dd></div>
+        </dl>
+      </div>
+
+      <div class="vm">
+        <div><h3>Our vision</h3><p>To be one of the leading security and cleaning companies in East Africa by 2030.</p></div>
+        <div><h3>Our mission</h3><p>To provide complete protection, to create a safe and clean environment, and to explore innovative ways of cleaning offices, homes, warehouses, hospitals, schools and other institutions.</p></div>
+      </div>
+
+      <h3 class="sub">Our core values</h3>
+      <ul class="values">
+        <li>Act like an owner in solving a problem</li>
+        <li>Transparency</li>
+        <li>Loyalty</li>
+        <li>Responsibility</li>
+        <li>Respect</li>
+        <li>Diligence</li>
+        <li>Integrity</li>
+        <li>Excellence</li>
+        <li>Hard work</li>
+        <li>Service</li>
+      </ul>
+
+      <h3 class="sub">Our goals for the first five years</h3>
+      <div class="goals">
+        <div>Build a service company whose first goal is to exceed customers' expectations.</div>
+        <div>Grow the number of clients we serve by 50% each year through superior service.</div>
+        <div>Develop a sustainable, contract-based business that lives off its own cash flow.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="story">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Our story</p>
+        <h2>From the army association to a trusted service company</h2>
+        <p>E.C. means Ethiopian Calendar.</p>
+      </div>
+      <ol class="log">
+        <li><div class="when">Before 2013 E.C.</div><div><h3>Years of service</h3><p>The skills, knowledge and discipline behind our work come from more than two decades in the Ethiopian national defence force.</p></div></li>
+        <li><div class="when">2013 E.C.</div><div><h3>The company is founded</h3><p>The National Ethiopian Army Association starts Fetno Derash as a private security and cleaning company. Our first reference letters, from Holy Trinity University and the Commercial Graduates Association, date from this year.</p></div></li>
+        <li><div class="when">2014 E.C.</div><div><h3>Guarding a whole village</h3><p>From 1 Hamle 2014 E.C. we begin guarding the Sunshine Meri Luke Village residence houses. The village association later sends a letter of thanks and, on 23 November 2025, a certificate of appreciation.</p></div></li>
+        <li><div class="when">Today</div><div><h3>A preferred partner</h3><p>After more than six years in private security, we are a preferred supplier to more than 15 industrial and commercial firms in Addis Ababa, and a certified corporate member of the Federal Police and the Defence Force.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="services">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">What we do</p>
+        <h2>Our services</h2>
+        <p>One company for the safety and the cleanliness of your premises.</p>
+      </div>
+      <div class="services">
+        <div><h3>Security guards</h3><p>Well-skilled, ethical guards for offices, banks, embassies, compounds, industrial sites and homes.</p></div>
+        <div><h3>Cleaning services</h3><p>Ethical, energetic cleaners for offices, homes, warehouses, hospitals, schools and other institutions.</p></div>
+        <div><h3>Security products</h3><p>A full range from simple deterrents to commercial-grade and high-risk industrial and government solutions.</p></div>
+        <div><h3>Installation and consulting</h3><p>Licensed security installers and consultants who match the right solution to your risk.</p></div>
+        <div><h3>Flexible contracts</h3><p>Daily, weekly and monthly service, with short-term and long-term agreements.</p></div>
+        <div><h3>Tailored security plans</h3><p>Plans for small, medium and large clients, in the city, across the country and at remote sites.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="clients">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Our clients</p>
+        <h2>Who we serve</h2>
+      </div>
+      <div class="serve">
+        <div><h3>Public sector</h3><ul><li>Government agencies</li><li>Embassies</li><li>Banks</li><li>Local councils</li><li>Utility and infrastructure operators</li></ul></div>
+        <div><h3>Business</h3><ul><li>Small, medium and large businesses</li><li>Offices and professional suites</li><li>Shops, cafes and restaurants</li><li>Franchise and corporate groups</li><li>Wholesale and distribution</li><li>Industrial companies and plants</li><li>Shopping centres</li></ul></div>
+        <div><h3>Property</h3><ul><li>Property developers and builders</li><li>Property managers</li><li>Real estate agencies</li><li>Accommodation providers</li><li>Homes and residential villages</li></ul></div>
+        <div><h3>Education and care</h3><ul><li>Schools, colleges and universities</li><li>Medical suites</li><li>Aged-care and child-care facilities</li></ul></div>
+      </div>
+
+      <h3 class="sub">Letters and certificates of appreciation</h3>
+      <div class="docs">
+        <button class="doc" type="button" data-full="images/doc-sunshine-certificate.jpg" data-cap="Sunshine Meri Luke Village Residence Houses Association: certificate of appreciation, 23 November 2025"><span class="thumb"><img src="images/doc-sunshine-certificate-thumb.jpg" alt="Certificate of appreciation from the Sunshine Meri Luke Village association" loading="lazy"></span><span><b>Sunshine Meri Luke Village</b>Certificate of appreciation, 23 November 2025</span></button>
+        <button class="doc" type="button" data-full="images/doc-sunshine-letter.jpg" data-cap="Sunshine Meri Luke Village Residence Houses Association: letter of thanks"><span class="thumb"><img src="images/doc-sunshine-letter-thumb.jpg" alt="Letter of thanks from the Sunshine Meri Luke Village association" loading="lazy"></span><span><b>Sunshine Meri Luke Village</b>Letter of thanks</span></button>
+        <button class="doc" type="button" data-full="images/doc-afra.jpg" data-cap="AFRA Import and Export PLC: letter of appreciation"><span class="thumb"><img src="images/doc-afra-thumb.jpg" alt="Letter of appreciation from AFRA Import and Export PLC" loading="lazy"></span><span><b>AFRA Import &amp; Export PLC</b>Letter of appreciation</span></button>
+        <button class="doc" type="button" data-full="images/doc-holy-trinity.jpg" data-cap="Holy Trinity University: reference letter"><span class="thumb"><img src="images/doc-holy-trinity-thumb.jpg" alt="Reference letter from Holy Trinity University" loading="lazy"></span><span><b>Holy Trinity University</b>Reference letter</span></button>
+        <button class="doc" type="button" data-full="images/doc-cga.jpg" data-cap="Commercial Graduates Association: reference letter"><span class="thumb"><img src="images/doc-cga-thumb.jpg" alt="Reference letter from the Commercial Graduates Association" loading="lazy"></span><span><b>Commercial Graduates Association</b>Reference letter</span></button>
+        <button class="doc" type="button" data-full="images/doc-certificate-appreciation.jpg" data-cap="Certificate of appreciation"><span class="thumb"><img src="images/doc-certificate-appreciation-thumb.jpg" alt="Certificate of appreciation in Amharic" loading="lazy"></span><span><b>Certificate of appreciation</b>Amharic certificate</span></button>
+      </div>
+      <p class="hint">Select a document to enlarge it.</p>
+    </div>
+  </section>
+
+  <section class="block" id="people">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Our people</p>
+        <h2>Selective in who we employ</h2>
+      </div>
+      <div class="two">
+        <div class="prose">
+          <p>Our guards and staff are fully trained on the products they use, how to apply them, and industry best practice. They meet our high customer-service standards, so you can rely on the quality of every person we send to your site.</p>
+          <p>Our General Manager, Tariku Bekle Westifnose, has more than 25 years of practical experience in the security and peace-keeping industry. He has also served as an industry trainer and as a member of the military, which gives him strong leadership and a broad vision for the company as it grows.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Every guard and our firm hold</dt><dd>National Police Clearance<br>Security Installer licence<br>Security Consultant licence</dd></div>
+          <div><dt>Additional licences</dt><dd>Where required for a person's specific expertise</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="credentials">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Credentials</p>
+        <h2>Registered and licensed</h2>
+        <p>Our registration, licences and tax details, so you can verify us.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Commercial registration</dt><dd>No. AR/AA/2/0007399/2013</dd></div>
+        <div><dt>Business licence</dt><dd>Security and cleaning service, Addis Ababa City Administration Trade Bureau</dd></div>
+        <div><dt>Tax ID (TIN)</dt><dd>0068559128</dd></div>
+        <div><dt>VAT registration</dt><dd>19715521429</dd></div>
+        <div><dt>Private security agency</dt><dd>Quality Assurance Certificate, Level Two (federal)</dd></div>
+        <div><dt>Employment agency</dt><dd>Licensed to provide local employment exchange service, Addis Ababa City Government</dd></div>
+        <div><dt>Memberships</dt><dd>Corporate member of the Federal Police and of the Defence Force, both certified</dd></div>
+        <div><dt>Government procurement</dt><dd>Registered supplier on the eGP system</dd></div>
+      </dl>
+      <h3 class="sub">Registration and licence documents</h3>
+      <div class="docs">
+        <button class="doc" type="button" data-full="images/reg-commercial.jpg" data-cap="Commercial Registration Certificate"><span class="thumb"><img src="images/reg-commercial-thumb.jpg" alt="Commercial Registration Certificate" loading="lazy"></span><span><b>Commercial Registration Certificate</b>Addis Ababa Trade and Industry Development Bureau</span></button>
+        <button class="doc" type="button" data-full="images/reg-business-licence.jpg" data-cap="Business Licence"><span class="thumb"><img src="images/reg-business-licence-thumb.jpg" alt="Business Licence" loading="lazy"></span><span><b>Business Licence</b>Addis Ababa City Administration Trade Bureau</span></button>
+        <button class="doc" type="button" data-full="images/reg-vat.jpg" data-cap="Value Added Tax Registration Certificate"><span class="thumb"><img src="images/reg-vat-thumb.jpg" alt="Value Added Tax Registration Certificate" loading="lazy"></span><span><b>VAT Registration Certificate</b>Ministry of Revenues</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Get in touch</p>
+        <h2>Contact us</h2>
+        <p>To request a quote, call or email us with the type of site, its location and the service you need.</p>
+      </div>
+      <div class="contact-grid">
+        <dl class="facts">
+          <div><dt>Phone</dt><dd class="phones"><a href="tel:+251988604689">0988 604 689</a><a href="tel:+251912162242">0912 162 242</a><a href="tel:+251983743212">0983 743 212</a><a href="tel:+251911722497">0911 722 497</a><a href="tel:+251911101617">0911 101 617</a></dd></div>
+          <div><dt>Email</dt><dd class="mail"><a href="mailto:fetinoderash123@gmail.com">fetinoderash123@gmail.com</a></dd></div>
+          <div><dt>Address</dt><dd>Arada Sub-city, Woreda 09, House No. New/F3-15<br>Addis Ababa, Ethiopia</dd></div>
+        </dl>
+        <div class="prose">
+          <p>Our team will reply to every request and can visit your site before any plan or contract is agreed.</p>
+          <p>Whether you need one guard for a home or a full security and cleaning team for a large organization, we will build a plan around your needs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="zig" aria-hidden="true"></div>
+<footer class="site">
+  <div class="wrap">
+    <div class="fb"><img src="images/logo.png" alt=""><span>&copy; <span id="year">2026</span> Fetno Derash Security and Cleaning Service PLC</span></div>
+    <span class="am">ፈጥኖ ደራሽ የጥበቃና የፅዳት አገልግሎት ኃ/የተ/የግ/ማህበር</span>
+  </div>
+</footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Document viewer" hidden>
+  <button type="button" id="lb-close">Close</button>
+  <img id="lb-img" alt="">
+  <p id="lb-cap"></p>
+</div>
+
+<script>
+(function(){
+  var y=document.getElementById('year'); if(y) y.textContent=new Date().getFullYear();
+  var btn=document.getElementById('menu-btn'), nav=document.getElementById('nav');
+  btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false');});
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');}});
+  var lb=document.getElementById('lb'), lbImg=document.getElementById('lb-img'), lbCap=document.getElementById('lb-cap'), lbClose=document.getElementById('lb-close'), last=null;
+  function open(b){last=b;lbImg.src=b.getAttribute('data-full');lbImg.alt=b.getAttribute('data-cap')||'';lbCap.textContent=b.getAttribute('data-cap')||'';lb.hidden=false;lbClose.focus();}
+  function close(){lb.hidden=true;lbImg.removeAttribute('src');if(last)last.focus();}
+  Array.prototype.forEach.call(document.querySelectorAll('.doc'),function(b){b.addEventListener('click',function(){open(b);});});
+  lbClose.addEventListener('click',close);
+  lb.addEventListener('click',function(e){if(e.target===lb)close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!lb.hidden)close();});
+})();
+</script>
+</body>
+</html>
